@@ -1,10 +1,6 @@
 # Configuration
-
 This page explains how to configure the mod using the `config.ini` file.
 Default config can be found in [config/](https://github.com/Logersnamed/FreecamMod/blob/master/config/config.ini) directory.
-
-> [!IMPORTANT] 
-> If you changed something in the config while you are in game, don't forget to reload config with `reload_config` keybind.
 
 # [keybinds]
 Multiple keys can be combined using `+`  
