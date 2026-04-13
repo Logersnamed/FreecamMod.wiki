@@ -31,7 +31,7 @@ Save and restore camera state (position, rotation, FOV).
 
 Config:
 
-- `interpolation_time`
+- `[camera_state_manager].interpolation_time`
 
 Keybinds:
 
