@@ -25,9 +25,9 @@ Keybind:
 
 - `step_frames = F2`
 
-# Save / Load Camera State
+# Camera State Manager
 
-Save and restore camera state (position, rotation, FOV).
+Save, load, and interpolate between camera states (position, rotation, FOV).
 
 Config:
 
