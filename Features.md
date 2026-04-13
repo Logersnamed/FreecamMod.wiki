@@ -50,8 +50,8 @@ Keybinds:
 
 - `start/end_recording = F8`
 - `start/end_playing_recording = F9`
-- 
-Press F8 to start recording. Move your camera however you like.
-Press F8 again to stop recording.
-To play back the recording, press F9 (if still recording, F9 will end recording automatically).
-To stop playback, either press F9 again or simply wait for it to finish.
+
+Press F8 to start recording. Move your camera however you like.  
+Press F8 again to stop recording.  
+To play back the recording, press F9 (if still recording, F9 will end recording automatically).  
+To stop playback, either press F9 again or simply wait for it to finish.  
