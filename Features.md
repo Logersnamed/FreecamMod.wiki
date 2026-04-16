@@ -57,7 +57,8 @@ To play back the recording, press F9 (if still recording, F9 will end recording 
 To stop playback, either press F9 again or simply wait for it to finish.  
 
 # Speedhack
-Controls game speed
+Controls game speed.  
+Use fps unlocker for lower speeds.
 
 Keybinds:
 - `scroll_speedhack_modifier = V`
