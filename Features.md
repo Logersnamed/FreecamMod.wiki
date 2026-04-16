@@ -55,3 +55,15 @@ Press F8 to start recording. Move your camera however you like.
 Press F8 again to stop recording.  
 To play back the recording, press F9 (if still recording, F9 will end recording automatically).  
 To stop playback, either press F9 again or simply wait for it to finish.  
+
+# Speedhack
+Controls game speed
+
+Keybinds:
+- `scroll_speedhack_modifier = V`
+- `toggle_speedhack = F7`
+- `reset_speedhack_speed = CTRL + V + R !CTRL`
+
+Press F7 to toggle speedhack  
+Holding V, use scroll wheel to change speed
+Press Ctrl + V + R to reset speed to 1.0
