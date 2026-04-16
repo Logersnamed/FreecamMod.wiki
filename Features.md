@@ -65,5 +65,5 @@ Keybinds:
 - `reset_speedhack_speed = CTRL + V + R !CTRL`
 
 Press F7 to toggle speedhack  
-Holding V, use scroll wheel to change speed
+Holding V, use scroll wheel to change speed  
 Press Ctrl + V + R to reset speed to 1.0
