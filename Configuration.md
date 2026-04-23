@@ -13,7 +13,15 @@ Default config can be found in [config/](https://github.com/Logersnamed/FreecamM
 | `freeze_player` | 1 | Freezes player. If disabled player will react on jump action |
 | `disable_player_controls` | 1 | Disables input |
 | `reset_camera_settings` | 1 | Reset camera pos/rotation/fov to default on enable |
-| `always_use_custom_rotation` | 1 | Instead of using player camera as rotation source, uses a custom function. It allows more control over camera rotation. If always_use_custom_rotation = 0, some features won't work or may work incorrectly (e.g. freeze_game, roll rotation)
+
+---
+
+## [game_options]
+| Parameter | Default | Description |
+|----------|--------|------------|
+| `hide_hud` | 1 | Hides in-game HUD automatically when enable freecam |
+| `disable_anti_aliasing` | 0 | Disable anti-aliasing then automatically restore it |
+| `disable_motion_blur` | 0 | Disable motion blur then automatically restore it |
 
 ---
 
