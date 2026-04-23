@@ -7,7 +7,6 @@ Default config can be found in [config/](https://github.com/Logersnamed/FreecamM
 
 | Parameter | Default | Description |
 |----------|--------|------------|
-| `hide_hud` | 1 | Hides in-game HUD automatically when enable freecam |
 | `freeze_game` | 1 | Freezes almost entire game state |
 | `freeze_entities` | 1 | Freezes entities except player |
 | `freeze_player` | 1 | Freezes player. If disabled player will react on jump action |
@@ -17,11 +16,13 @@ Default config can be found in [config/](https://github.com/Logersnamed/FreecamM
 ---
 
 ## [game_options]
+Controls in-game options. When Freecam is enabled, selected options are temporarily changed. When Freecam is disabled, original values are restored automatically.
+
 | Parameter | Default | Description |
 |----------|--------|------------|
-| `hide_hud` | 1 | Hides in-game HUD automatically when enable freecam, then automatically restore it |
-| `disable_anti_aliasing` | 0 | Disables anti-aliasing then automatically restore it |
-| `disable_motion_blur` | 0 | Disables motion blur then automatically restore it |
+| `hide_hud` | 1 | Hides in-game HUD |
+| `disable_anti_aliasing` | 0 | Disables anti-aliasing |
+| `disable_motion_blur` | 0 | Disables motion blur |
 
 ---
 
