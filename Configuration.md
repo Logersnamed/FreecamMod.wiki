@@ -19,9 +19,9 @@ Default config can be found in [config/](https://github.com/Logersnamed/FreecamM
 ## [game_options]
 | Parameter | Default | Description |
 |----------|--------|------------|
-| `hide_hud` | 1 | Hides in-game HUD automatically when enable freecam |
-| `disable_anti_aliasing` | 0 | Disable anti-aliasing then automatically restore it |
-| `disable_motion_blur` | 0 | Disable motion blur then automatically restore it |
+| `hide_hud` | 1 | Hides in-game HUD automatically when enable freecam, then automatically restore it |
+| `disable_anti_aliasing` | 0 | Disables anti-aliasing then automatically restore it |
+| `disable_motion_blur` | 0 | Disables motion blur then automatically restore it |
 
 ---
 
