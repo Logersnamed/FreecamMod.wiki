@@ -7,11 +7,11 @@ Default config can be found in [config/](https://github.com/Logersnamed/FreecamM
 
 | Parameter | Default | Description |
 |----------|--------|------------|
-| `freeze_game` | 1 | Freezes almost entire game state |
-| `freeze_entities` | 1 | Freezes entities except player |
-| `freeze_player` | 1 | Freezes player. If disabled player will react on jump action |
-| `disable_player_controls` | 1 | Disables input |
-| `reset_camera_settings` | 1 | Reset camera pos/rotation/fov to default on enable |
+| `freeze_game` | true | Freezes almost entire game state |
+| `freeze_entities` | true | Freezes entities except player |
+| `freeze_player` | true | Freezes player. If disabled player will react on jump action |
+| `disable_player_controls` | true | Disables input |
+| `reset_camera_state` | true | Reset camera pos/rotation/fov to default on enable |
 
 ---
 
@@ -20,9 +20,9 @@ Controls in-game options. When Freecam is enabled, selected options are temporar
 
 | Parameter | Default | Description |
 |----------|--------|------------|
-| `hide_hud` | 1 | Hides in-game HUD |
-| `disable_anti_aliasing` | 0 | Disables anti-aliasing |
-| `disable_motion_blur` | 0 | Disables motion blur |
+| `hide_hud` | true | Hides in-game HUD |
+| `disable_anti_aliasing` | false | Disables anti-aliasing |
+| `disable_motion_blur` | false | Disables motion blur |
 
 ---
 
@@ -45,8 +45,8 @@ Controls in-game options. When Freecam is enabled, selected options are temporar
 
 | Parameter | Default | Description |
 |----------|--------|------------|
-| `smooth_camera_movement` | 1 | Camera won't stop instantly |
-| `smooth_camera_rotation` | 0 | Cinematic camera rotation (like minecraft F8) |
+| `smooth_camera_movement` | true | Camera won't stop instantly |
+| `smooth_camera_rotation` | false | Cinematic camera rotation (like minecraft F8) |
 | `sensitivity` | 0.5 | Sensitivity, while smooth_camera_rotation = 1 |
 | `tilt_speed` | 0.05 | Tilt speed, while smooth_camera_rotation = 1 |
 
@@ -70,6 +70,8 @@ Controls in-game options. When Freecam is enabled, selected options are temporar
 
 
 # Keybinds configuration
+
+Gamepad keybinds are currently not configurable
 
 ## Syntax
 Keys can be combined using `+`.
