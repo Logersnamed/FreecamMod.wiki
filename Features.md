@@ -58,13 +58,12 @@ To stop playback, either press F9 again or simply wait for it to finish.
 
 # Speedhack
 Controls game speed.  
-Use fps unlocker for lower speeds.
 
 Keybinds:
 - `scroll_speedhack_modifier = V`
 - `toggle_speedhack = F7`
-- `reset_speedhack_speed = CTRL + V + R !CTRL`
+- `reset_speedhack_speed = CTRL + V`
 
 Press F7 to toggle speedhack  
 Holding V, use scroll wheel to change speed  
-Press Ctrl + V + R to reset speed to 1.0
+Press Ctrl + V to reset speed to 1.0
