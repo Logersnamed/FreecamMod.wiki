@@ -28,6 +28,8 @@ Controls in-game options. When Freecam is enabled, selected options are temporar
 
 ## [camera_settings]
 
+All angles should be in radians.  
+
 | Parameter | Default | Description |
 |----------|--------|------------|
 | `sensitivity` | 1.0 | Mouse sensitivity |
@@ -35,9 +37,9 @@ Controls in-game options. When Freecam is enabled, selected options are temporar
 | `tilt_speed` | 0.5 | Roll speed |
 | `speed_multiplier` | 2.5 | Speed boost |
 | `zoom_speed` | 0.7 | Zoom speed |
-| `min_fov_degrees` | 0.004985 | Min FOV |
-| `max_fov_degrees` | 154.698593 | Max FOV |
-| `pitch_limit_degrees` | 88.808456 | Camera limit on Y axis. Set 0 to remove limit. |
+| `min_fov` | 0.000087 | Min FOV |
+| `max_fov` | 2.7 | Max FOV |
+| `pitch_limit` | 1.55 | Camera limit on Y axis. Set 0 to remove limit. |
 
 ---
 
